@@ -606,6 +606,111 @@ h1 span {
     line-height: 1.9;
 }
 
+/* OUR HISTORY */
+
+.history {
+    padding: 100px 9%;
+    background: #ffffff;
+    text-align: center;
+}
+
+.history-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.history-label {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.history h2 {
+    font-size: clamp(36px, 5vw, 52px);
+    letter-spacing: -2px;
+    margin-bottom: 18px;
+}
+
+.history-intro {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 540px;
+    margin: 0 auto;
+}
+
+/* TIMELINE */
+
+.timeline {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    position: relative;
+    margin-top: 75px;
+    text-align: left;
+}
+
+/* The line is drawn between the two timeline markers */
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    right: 12px;
+    height: 3px;
+    background: #e3e9f6;
+}
+
+.timeline-item {
+    position: relative;
+    padding-top: 45px;
+}
+
+.timeline-dot {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    background: var(--blue);
+    border: 6px solid #e3ebff;
+    z-index: 2;
+}
+
+.timeline-item:nth-child(2) .timeline-dot {
+    background: var(--purple);
+    border-color: #eee9ff;
+}
+
+.timeline-date {
+    display: block;
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.timeline-item:nth-child(2) .timeline-date {
+    color: var(--purple);
+}
+
+.timeline-item h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.timeline-item p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 410px;
+}
+
 /* FOOTER */
 
 footer {
@@ -697,6 +802,43 @@ footer {
 
     .drive-item {
         text-align: center;
+    }
+
+    /* HISTORY MOBILE */
+
+    .history {
+        padding: 75px 7%;
+    }
+
+    .timeline {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin-top: 50px;
+        padding-left: 12px;
+    }
+
+    .timeline::before {
+        display: none;
+    }
+
+    .timeline::after {
+        content: "";
+        position: absolute;
+        top: 12px;
+        bottom: 12px;
+        left: 24px;
+        width: 3px;
+        background: #e3e9f6;
+    }
+
+    .timeline-item {
+        padding-top: 0;
+        padding-left: 50px;
+    }
+
+    .timeline-dot {
+        left: 0;
+        top: 0;
     }
 }
 
@@ -835,41 +977,25 @@ footer {
 
         <div class="cards">
 
-            <!-- GAME DEVELOPMENT -->
-
             <div class="flip-card" tabindex="0" role="button"
                  aria-label="Game Development. Hover or focus to reveal description.">
 
                 <div class="flip-inner">
 
                     <div class="card-face card-front">
-
                         <div class="card-icon">🎮</div>
-
                         <h3>Game Development</h3>
-
                         <div class="card-hint">DISCOVER MORE ↗</div>
-
                     </div>
 
                     <div class="card-face card-back">
-
                         <div class="card-icon">🎮</div>
-
                         <h3>Game Development</h3>
-
-                        <p>
-                            Creating and developing
-                            original games.
-                        </p>
-
+                        <p>Creating and developing original games.</p>
                     </div>
 
                 </div>
-
             </div>
-
-            <!-- CREATIVE IDEAS -->
 
             <div class="flip-card" tabindex="0" role="button"
                  aria-label="Creative Ideas. Hover or focus to reveal description.">
@@ -877,33 +1003,19 @@ footer {
                 <div class="flip-inner">
 
                     <div class="card-face card-front purple">
-
                         <div class="card-icon">💡</div>
-
                         <h3>Creative Ideas</h3>
-
                         <div class="card-hint">DISCOVER MORE ↗</div>
-
                     </div>
 
                     <div class="card-face card-back">
-
                         <div class="card-icon">💡</div>
-
                         <h3>Creative Ideas</h3>
-
-                        <p>
-                            Exploring concepts and
-                            new possibilities.
-                        </p>
-
+                        <p>Exploring concepts and new possibilities.</p>
                     </div>
 
                 </div>
-
             </div>
-
-            <!-- BUILDING EXPERIENCES -->
 
             <div class="flip-card" tabindex="0" role="button"
                  aria-label="Building Experiences. Hover or focus to reveal description.">
@@ -911,30 +1023,18 @@ footer {
                 <div class="flip-inner">
 
                     <div class="card-face card-front orange">
-
                         <div class="card-icon">✨</div>
-
                         <h3>Building Experiences</h3>
-
                         <div class="card-hint">DISCOVER MORE ↗</div>
-
                     </div>
 
                     <div class="card-face card-back">
-
                         <div class="card-icon">✨</div>
-
                         <h3>Building Experiences</h3>
-
-                        <p>
-                            Making games enjoyable
-                            and memorable.
-                        </p>
-
+                        <p>Making games enjoyable and memorable.</p>
                     </div>
 
                 </div>
-
             </div>
 
         </div>
@@ -959,67 +1059,29 @@ footer {
 
         <div class="drives-columns">
 
-            <!-- ORIGINALITY -->
-
             <div class="drive-item originality">
-
                 <div class="drive-icon">💡</div>
-
                 <h3>Originality</h3>
-
                 <p>
                     We believe every great game starts with an idea.
                     We aim to develop original concepts and bring
                     our own ideas to life, creating experiences
                     that stand out through their individuality.
                 </p>
-
             </div>
 
-            <!-- CREATIVITY -->
-
             <div class="drive-item creativity">
-
                 <div class="drive-icon">🎨</div>
-
                 <h3>Creativity</h3>
-
                 <p>
                     Creativity is at the heart of what we do.
                     We enjoy exploring different concepts,
                     experimenting with possibilities and finding
                     interesting ways to turn ideas into engaging games.
                 </p>
-
             </div>
-
-            <!-- QUALITY -->
 
             <div class="drive-item quality">
-
                 <div class="drive-icon">⭐</div>
-
                 <h3>Quality</h3>
-
-                <p>
-                    We want every game we create to feel carefully
-                    developed. We aim to make our work enjoyable,
-                    polished and memorable.
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-</main>
-
-<footer>
-    © 2026 CreativeJUMP Studio. All rights reserved.
-</footer>
-
-</body>
-</html>
+                <
