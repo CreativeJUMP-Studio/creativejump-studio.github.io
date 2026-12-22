@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CreativeJUMP Studio is an independent British-Belgian game development studio driven by creativity and original ideas.">
 <title>CreativeJUMP Studio</title>
 
 <style>
@@ -13,6 +14,7 @@
     --purple: #9178f5;
     --orange: #ffad70;
     --muted: #68748a;
+    --light: #f7f9ff;
 }
 
 * {
@@ -30,6 +32,10 @@ body {
     background: #fff;
     color: var(--navy);
     overflow-x: hidden;
+}
+
+section {
+    width: 100%;
 }
 
 /* HEADER */
@@ -303,7 +309,7 @@ h1 span {
 
 .about {
     padding: 105px 9%;
-    background: #f7f9ff;
+    background: var(--light);
 }
 
 .about-container {
@@ -415,7 +421,7 @@ h1 span {
 
 .what-we-do {
     padding: 100px 9%;
-    background: #ffffff;
+    background: #fff;
     text-align: center;
 }
 
@@ -503,7 +509,7 @@ h1 span {
 }
 
 .card-back {
-    background: #17233d;
+    background: var(--navy);
     transform: rotateY(180deg);
 }
 
@@ -534,7 +540,7 @@ h1 span {
 
 .what-drives-us {
     padding: 100px 9%;
-    background: #f7f9ff;
+    background: var(--light);
     text-align: center;
 }
 
@@ -567,13 +573,14 @@ h1 span {
 
 .drives-columns {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 55px;
     margin-top: 55px;
     text-align: left;
 }
 
 .drive-item {
+    min-width: 0;
     padding-top: 22px;
     border-top: 4px solid;
 }
@@ -604,13 +611,14 @@ h1 span {
     color: var(--muted);
     font-size: 15px;
     line-height: 1.9;
+    overflow-wrap: break-word;
 }
 
 /* OUR HISTORY */
 
 .history {
     padding: 100px 9%;
-    background: #ffffff;
+    background: #fff;
     text-align: center;
 }
 
@@ -652,8 +660,6 @@ h1 span {
     text-align: left;
 }
 
-/* The line is drawn between the two timeline markers */
-
 .timeline::before {
     content: "";
     position: absolute;
@@ -667,6 +673,7 @@ h1 span {
 .timeline-item {
     position: relative;
     padding-top: 45px;
+    min-width: 0;
 }
 
 .timeline-dot {
@@ -788,8 +795,6 @@ footer {
         height: 230px;
     }
 
-    /* WHAT DRIVES US MOBILE */
-
     .what-drives-us {
         padding: 75px 7%;
     }
@@ -803,8 +808,6 @@ footer {
     .drive-item {
         text-align: center;
     }
-
-    /* HISTORY MOBILE */
 
     .history {
         padding: 75px 7%;
@@ -859,6 +862,10 @@ footer {
     .car {
         left: calc(50% - 150px);
     }
+
+    html {
+        scroll-behavior: auto;
+    }
 }
 </style>
 </head>
@@ -866,7 +873,7 @@ footer {
 <body>
 
 <header>
-    <a class="logo" href="#">
+    <a class="logo" href="#" aria-label="CreativeJUMP Studio homepage">
         <img src="logo.png" alt="CreativeJUMP Studio">
     </a>
 </header>
@@ -876,7 +883,6 @@ footer {
 <!-- HOMEPAGE -->
 
 <section class="hero">
-
     <p class="eyebrow">INDEPENDENT GAME STUDIO</p>
 
     <h1>
@@ -889,12 +895,11 @@ footer {
         British-Belgian game development studio
         driven by creativity and original ideas.
     </p>
-
 </section>
 
 <!-- RACING SCENE -->
 
-<section class="racing-scene">
+<section class="racing-scene" aria-label="Animated racing car illustration">
 
     <div class="sun"></div>
     <div class="decor-circle"></div>
@@ -924,11 +929,9 @@ footer {
 <!-- ABOUT US -->
 
 <section class="about">
-
     <div class="about-container">
 
         <div class="about-text">
-
             <div class="about-label">GET TO KNOW US</div>
 
             <h2>About <span>Us.</span></h2>
@@ -946,7 +949,6 @@ footer {
                 We believe in originality, innovation and
                 the possibilities of game development.
             </p>
-
         </div>
 
         <div class="about-art">
@@ -957,13 +959,11 @@ footer {
         </div>
 
     </div>
-
 </section>
 
 <!-- WHAT WE DO -->
 
 <section class="what-we-do">
-
     <div class="what-container">
 
         <div class="what-label">OUR WORK</div>
@@ -979,7 +979,6 @@ footer {
 
             <div class="flip-card" tabindex="0" role="button"
                  aria-label="Game Development. Hover or focus to reveal description.">
-
                 <div class="flip-inner">
 
                     <div class="card-face card-front">
@@ -999,7 +998,6 @@ footer {
 
             <div class="flip-card" tabindex="0" role="button"
                  aria-label="Creative Ideas. Hover or focus to reveal description.">
-
                 <div class="flip-inner">
 
                     <div class="card-face card-front purple">
@@ -1019,7 +1017,6 @@ footer {
 
             <div class="flip-card" tabindex="0" role="button"
                  aria-label="Building Experiences. Hover or focus to reveal description.">
-
                 <div class="flip-inner">
 
                     <div class="card-face card-front orange">
@@ -1038,15 +1035,12 @@ footer {
             </div>
 
         </div>
-
     </div>
-
 </section>
 
 <!-- WHAT DRIVES US -->
 
 <section class="what-drives-us">
-
     <div class="drives-container">
 
         <div class="drives-label">OUR PRINCIPLES</div>
@@ -1076,12 +1070,4 @@ footer {
                 <p>
                     Creativity is at the heart of what we do.
                     We enjoy exploring different concepts,
-                    experimenting with possibilities and finding
-                    interesting ways to turn ideas into engaging games.
-                </p>
-            </div>
-
-            <div class="drive-item quality">
-                <div class="drive-icon">⭐</div>
-                <h3>Quality</h3>
-                <
+                    e
