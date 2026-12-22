@@ -411,6 +411,125 @@ h1 span {
     left: 65px;
 }
 
+/* WHAT WE DO */
+
+.what-we-do {
+    padding: 100px 9%;
+    background: #ffffff;
+    text-align: center;
+}
+
+.what-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.what-label {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.what-we-do h2 {
+    font-size: clamp(36px, 5vw, 52px);
+    letter-spacing: -2px;
+    margin-bottom: 18px;
+}
+
+.what-intro {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 540px;
+    margin: 0 auto 50px;
+}
+
+/* FLIP CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: left;
+}
+
+.flip-card {
+    height: 270px;
+    perspective: 1000px;
+    cursor: pointer;
+    outline: none;
+}
+
+.flip-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform .7s ease;
+}
+
+.flip-card:hover .flip-inner,
+.flip-card:focus .flip-inner,
+.flip-card:focus-within .flip-inner {
+    transform: rotateY(180deg);
+}
+
+.card-face {
+    position: absolute;
+    inset: 0;
+    border-radius: 22px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    overflow: hidden;
+}
+
+.card-front {
+    background: var(--blue);
+}
+
+.card-front.purple {
+    background: var(--purple);
+}
+
+.card-front.orange {
+    background: #ee985f;
+}
+
+.card-back {
+    background: #17233d;
+    transform: rotateY(180deg);
+}
+
+.card-icon {
+    font-size: 35px;
+}
+
+.card-face h3 {
+    font-size: 23px;
+    line-height: 1.25;
+    max-width: 230px;
+}
+
+.card-hint {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    opacity: .8;
+}
+
+.card-back p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #e1e7f5;
+}
+
 /* FOOTER */
 
 footer {
@@ -474,6 +593,19 @@ footer {
     .about-art {
         min-height: 280px;
     }
+
+    .what-we-do {
+        padding: 75px 7%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .flip-card {
+        height: 230px;
+    }
 }
 
 /* ACCESSIBILITY */
@@ -484,6 +616,10 @@ footer {
     .road-lines,
     .speed-line {
         animation: none;
+    }
+
+    .flip-inner {
+        transition: none;
     }
 
     .car {
@@ -531,7 +667,6 @@ footer {
     <div class="decor-dot"></div>
 
     <div class="car-track">
-
         <div class="car">
             <div class="car-body"></div>
             <div class="car-nose"></div>
@@ -539,14 +674,11 @@ footer {
             <div class="car-window"></div>
             <div class="car-stripe"></div>
             <div class="car-light"></div>
-
             <div class="wheel wheel-one"></div>
             <div class="wheel wheel-two"></div>
-
             <div class="speed-line speed-one"></div>
             <div class="speed-line speed-two"></div>
         </div>
-
     </div>
 
     <div class="road">
@@ -565,9 +697,7 @@ footer {
 
             <div class="about-label">GET TO KNOW US</div>
 
-            <h2>
-                About <span>Us.</span>
-            </h2>
+            <h2>About <span>Us.</span></h2>
 
             <p>
                 CreativeJUMP Studio is an independent
@@ -586,11 +716,134 @@ footer {
         </div>
 
         <div class="about-art">
-
             <div class="art-circle"></div>
             <div class="art-dot"></div>
             <div class="art-small"></div>
             <div class="art-square"></div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WHAT WE DO -->
+
+<section class="what-we-do">
+
+    <div class="what-container">
+
+        <div class="what-label">OUR WORK</div>
+
+        <h2>What We Do</h2>
+
+        <p class="what-intro">
+            Discover what drives CreativeJUMP Studio
+            and what we aim to create.
+        </p>
+
+        <div class="cards">
+
+            <!-- GAME DEVELOPMENT -->
+
+            <div class="flip-card" tabindex="0" role="button"
+                 aria-label="Game Development. Hover or focus to reveal description.">
+
+                <div class="flip-inner">
+
+                    <div class="card-face card-front">
+
+                        <div class="card-icon">🎮</div>
+
+                        <h3>Game Development</h3>
+
+                        <div class="card-hint">DISCOVER MORE ↗</div>
+
+                    </div>
+
+                    <div class="card-face card-back">
+
+                        <div class="card-icon">🎮</div>
+
+                        <h3>Game Development</h3>
+
+                        <p>
+                            Creating and developing
+                            original games.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CREATIVE IDEAS -->
+
+            <div class="flip-card" tabindex="0" role="button"
+                 aria-label="Creative Ideas. Hover or focus to reveal description.">
+
+                <div class="flip-inner">
+
+                    <div class="card-face card-front purple">
+
+                        <div class="card-icon">💡</div>
+
+                        <h3>Creative Ideas</h3>
+
+                        <div class="card-hint">DISCOVER MORE ↗</div>
+
+                    </div>
+
+                    <div class="card-face card-back">
+
+                        <div class="card-icon">💡</div>
+
+                        <h3>Creative Ideas</h3>
+
+                        <p>
+                            Exploring concepts and
+                            new possibilities.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- BUILDING EXPERIENCES -->
+
+            <div class="flip-card" tabindex="0" role="button"
+                 aria-label="Building Experiences. Hover or focus to reveal description.">
+
+                <div class="flip-inner">
+
+                    <div class="card-face card-front orange">
+
+                        <div class="card-icon">✨</div>
+
+                        <h3>Building Experiences</h3>
+
+                        <div class="card-hint">DISCOVER MORE ↗</div>
+
+                    </div>
+
+                    <div class="card-face card-back">
+
+                        <div class="card-icon">✨</div>
+
+                        <h3>Building Experiences</h3>
+
+                        <p>
+                            Making games enjoyable
+                            and memorable.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
 
         </div>
 
