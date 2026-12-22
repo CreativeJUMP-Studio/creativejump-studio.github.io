@@ -1,1 +1,278 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Careers | CreativeJUMP Studio</title>
+
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <style>
+        :root {
+            --blue: #2864ed;
+            --navy: #17233d;
+            --purple: #9178f5;
+            --orange: #ffad70;
+            --muted: #68748a;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+            color: var(--navy);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* HEADER */
+
+        header {
+            width: 100%;
+            padding: 35px 20px 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 35px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--navy);
+            font-size: 14px;
+            font-weight: 700;
+            transition: color .2s ease;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: var(--blue);
+        }
+
+        /* MAIN CONTENT */
+
+        main {
+            flex: 1;
+        }
+
+        .careers {
+            max-width: 850px;
+            margin: 100px auto 110px;
+            padding: 0 25px;
+            text-align: center;
+        }
+
+        .eyebrow {
+            color: var(--blue);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            margin-bottom: 18px;
+        }
+
+        .careers h1 {
+            font-size: clamp(42px, 7vw, 64px);
+            font-weight: 800;
+            letter-spacing: -2px;
+            margin-bottom: 22px;
+        }
+
+        .intro {
+            max-width: 650px;
+            margin: 0 auto;
+            color: var(--muted);
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        /* CAREERS INFORMATION */
+
+        .careers-info {
+            max-width: 650px;
+            margin: 55px auto 0;
+            padding: 38px 35px;
+            background: #f7f9ff;
+            border-radius: 18px;
+            border-top: 4px solid var(--blue);
+        }
+
+        .careers-info h2 {
+            font-size: 23px;
+            margin-bottom: 16px;
+        }
+
+        .careers-info p {
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .careers-info p + p {
+            margin-top: 14px;
+        }
+
+        .unpaid-note {
+            color: var(--navy);
+            font-weight: 700;
+        }
+
+        /* FLUXER */
+
+        .fluxer-link {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px 15px;
+            background: #fff;
+        }
+
+        .fluxer-link img {
+            width: 48px;
+            height: 48px;
+            display: block;
+            transition: transform .2s ease;
+        }
+
+        .fluxer-link:hover img {
+            transform: scale(1.12);
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 700px) {
+            header {
+                padding-top: 28px;
+            }
+
+            nav {
+                gap: 28px;
+            }
+
+            .careers {
+                margin: 75px auto 85px;
+            }
+
+            .careers-info {
+                padding: 30px 22px;
+            }
+
+            .intro {
+                font-size: 16px;
+            }
+        }
+
+        /* ACCESSIBILITY */
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                transition-duration: 0.01ms !important;
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
+            <a href="careers.html" class="active" aria-current="page">Careers</a>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+        <section class="careers">
+
+            <div class="eyebrow">CREATIVEJUMP STUDIO</div>
+
+            <h1>Careers</h1>
+
+            <p class="intro">
+                Be part of something creative.
+                At CreativeJUMP Studio, we're passionate about
+                creativity, original ideas and developing games.
+                As we grow, we hope to create opportunities for
+                people who share that passion.
+            </p>
+
+            <div class="careers-info">
+
+                <h2>Current Opportunities</h2>
+
+                <p>
+                    We're not currently recruiting, and there are
+                    no vacancies available at this time.
+                </p>
+
+                <p class="unpaid-note">
+                    Please note: Any opportunities offered by
+                    CreativeJUMP Studio in the future will be unpaid.
+                </p>
+
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FLUXER -->
+
+    <a class="fluxer-link"
+       href="https://fluxer.gg/LuEiOCBJ"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Join CreativeJUMP Studio on Fluxer">
+
+        <img
+            src="https://fluxer.com/press/download/fluxer-symbol-color.svg"
+            alt="Fluxer">
+
+    </a>
+
+    <!-- FOOTER -->
+
+    <footer>
+        © <span id="year"></span>
+        CreativeJUMP Studio. All rights reserved.
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
+
