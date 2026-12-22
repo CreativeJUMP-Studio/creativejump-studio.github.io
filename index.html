@@ -1,1 +1,428 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CreativeJUMP Studio</title>
+
+<style>
+:root {
+    --blue: #2864ed;
+    --navy: #17233d;
+    --muted: #68748a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    color: var(--navy);
+    overflow-x: hidden;
+}
+
+/* HEADER */
+
+header {
+    height: 92px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 195px;
+    height: auto;
+    display: block;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 690px;
+    padding: 60px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    align-items: center;
+    gap: 30px;
+    position: relative;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+    animation: enter 0.8s ease both;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 27px;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 25px;
+    height: 3px;
+    background: var(--blue);
+    border-radius: 5px;
+}
+
+h1 {
+    font-size: clamp(50px, 6vw, 82px);
+    line-height: 1.04;
+    letter-spacing: -4px;
+    font-weight: 800;
+    max-width: 550px;
+}
+
+h1 span {
+    color: var(--blue);
+}
+
+.description {
+    max-width: 430px;
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.8;
+    margin-top: 27px;
+}
+
+/* ARTWORK */
+
+.scene {
+    height: 490px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: float 5s ease-in-out infinite;
+}
+
+.circle {
+    position: absolute;
+    width: 390px;
+    height: 390px;
+    border-radius: 50%;
+    background: #eef3ff;
+}
+
+.circle::before {
+    content: "";
+    position: absolute;
+    inset: 45px;
+    border: 2px dashed #c7d6ff;
+    border-radius: 50%;
+}
+
+.blob {
+    position: absolute;
+    width: 105px;
+    height: 105px;
+    background: #ffbd72;
+    border-radius: 30% 70% 65% 35%;
+    top: 38px;
+    right: 7%;
+    transform: rotate(25deg);
+}
+
+.small-circle {
+    position: absolute;
+    width: 42px;
+    height: 42px;
+    background: #a68bff;
+    border-radius: 50%;
+    left: 7%;
+    top: 100px;
+}
+
+.green-dot {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    background: #60d9b2;
+    border-radius: 50%;
+    right: 12%;
+    bottom: 90px;
+}
+
+/* ROAD */
+
+.road {
+    width: 115%;
+    height: 115px;
+    position: absolute;
+    bottom: 105px;
+    left: -8%;
+    background: #283650;
+    border-radius: 50%;
+    transform: rotate(-12deg);
+    box-shadow: 0 20px 35px #17233d25;
+}
+
+.road::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 55px;
+    border-top: 4px dashed #ffffff;
+}
+
+/* CAR */
+
+.car {
+    width: 320px;
+    height: 150px;
+    position: relative;
+    z-index: 2;
+    transform: rotate(-12deg);
+    margin-top: 20px;
+}
+
+.car-shadow {
+    position: absolute;
+    width: 270px;
+    height: 20px;
+    background: #17233d30;
+    filter: blur(9px);
+    bottom: 5px;
+    left: 25px;
+}
+
+.car-body {
+    position: absolute;
+    width: 275px;
+    height: 72px;
+    left: 20px;
+    bottom: 30px;
+    background: linear-gradient(140deg, #5290ff, #2055dc);
+    border-radius: 80% 35% 20% 25%;
+    box-shadow: inset 0 -8px 0 #1748bd;
+}
+
+.car-window {
+    position: absolute;
+    width: 110px;
+    height: 48px;
+    left: 100px;
+    bottom: 92px;
+    background: #a8d5ff;
+    clip-path: polygon(22% 0, 78% 0, 100% 100%, 0 100%);
+    border-radius: 12px;
+}
+
+.car-stripe {
+    position: absolute;
+    width: 80px;
+    height: 8px;
+    background: #ffbd72;
+    bottom: 70px;
+    left: 160px;
+    transform: rotate(-2deg);
+    border-radius: 10px;
+}
+
+.headlight {
+    position: absolute;
+    width: 20px;
+    height: 12px;
+    right: 20px;
+    bottom: 75px;
+    background: #fff4c2;
+    border-radius: 50%;
+}
+
+.wheel {
+    position: absolute;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #18243a;
+    border: 9px solid #536078;
+    bottom: 5px;
+    z-index: 3;
+}
+
+.wheel.left {
+    left: 65px;
+}
+
+.wheel.right {
+    right: 55px;
+}
+
+/* SPEED LINES */
+
+.speed {
+    position: absolute;
+    height: 5px;
+    border-radius: 10px;
+    background: #ff9b73;
+    left: -5%;
+}
+
+.speed.one {
+    width: 75px;
+    top: 38%;
+}
+
+.speed.two {
+    width: 45px;
+    top: 43%;
+    left: 0;
+}
+
+.speed.three {
+    width: 60px;
+    bottom: 32%;
+    left: 5%;
+    background: #8e7bff;
+}
+
+/* ANIMATION */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes enter {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+    header {
+        height: 80px;
+        padding: 0 6%;
+    }
+
+    .logo img {
+        width: 165px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 55px 6% 20px;
+    }
+
+    .eyebrow {
+        justify-content: center;
+    }
+
+    h1 {
+        margin: auto;
+        letter-spacing: -2px;
+    }
+
+    .description {
+        margin: 23px auto 0;
+    }
+
+    .scene {
+        height: 400px;
+        transform: scale(.85);
+    }
+
+    .circle {
+        width: 310px;
+        height: 310px;
+    }
+}
+
+@media (max-width: 420px) {
+    .scene {
+        transform: scale(.72);
+        margin: -30px -35px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a class="logo" href="#">
+        <img src="logo.png" alt="CreativeJUMP Studio">
+    </a>
+</header>
+
+<main>
+<section class="hero">
+
+    <div class="hero-text">
+        <div class="eyebrow">INDEPENDENT GAME STUDIO</div>
+
+        <h1>
+            Ideas become
+            <span>experiences.</span>
+        </h1>
+
+        <p class="description">
+            We're CreativeJUMP Studio, an independent British-Belgian
+            game development studio driven by creativity,
+            original ideas and the excitement of making games.
+        </p>
+    </div>
+
+    <div class="scene">
+        <div class="circle"></div>
+        <div class="blob"></div>
+        <div class="small-circle"></div>
+        <div class="green-dot"></div>
+
+        <div class="speed one"></div>
+        <div class="speed two"></div>
+        <div class="speed three"></div>
+
+        <div class="road"></div>
+
+        <div class="car">
+            <div class="car-shadow"></div>
+            <div class="car-body"></div>
+            <div class="car-window"></div>
+            <div class="car-stripe"></div>
+            <div class="headlight"></div>
+            <div class="wheel left"></div>
+            <div class="wheel right"></div>
+        </div>
+    </div>
+
+</section>
+</main>
+
+</body>
+</html>
+
