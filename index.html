@@ -530,6 +530,82 @@ h1 span {
     color: #e1e7f5;
 }
 
+/* WHAT DRIVES US */
+
+.what-drives-us {
+    padding: 100px 9%;
+    background: #f7f9ff;
+    text-align: center;
+}
+
+.drives-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.drives-label {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.what-drives-us h2 {
+    font-size: clamp(36px, 5vw, 52px);
+    letter-spacing: -2px;
+    margin-bottom: 18px;
+}
+
+.drives-intro {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 540px;
+    margin: 0 auto;
+}
+
+.drives-columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 55px;
+    margin-top: 55px;
+    text-align: left;
+}
+
+.drive-item {
+    padding-top: 22px;
+    border-top: 4px solid;
+}
+
+.drive-item.originality {
+    border-color: var(--blue);
+}
+
+.drive-item.creativity {
+    border-color: var(--purple);
+}
+
+.drive-item.quality {
+    border-color: var(--orange);
+}
+
+.drive-icon {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.drive-item h3 {
+    font-size: 23px;
+    margin-bottom: 14px;
+}
+
+.drive-item p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
 /* FOOTER */
 
 footer {
@@ -605,6 +681,22 @@ footer {
 
     .flip-card {
         height: 230px;
+    }
+
+    /* WHAT DRIVES US MOBILE */
+
+    .what-drives-us {
+        padding: 75px 7%;
+    }
+
+    .drives-columns {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin-top: 40px;
+    }
+
+    .drive-item {
+        text-align: center;
     }
 }
 
@@ -842,6 +934,78 @@ footer {
                     </div>
 
                 </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WHAT DRIVES US -->
+
+<section class="what-drives-us">
+
+    <div class="drives-container">
+
+        <div class="drives-label">OUR PRINCIPLES</div>
+
+        <h2>What Drives Us</h2>
+
+        <p class="drives-intro">
+            The principles behind everything we create.
+        </p>
+
+        <div class="drives-columns">
+
+            <!-- ORIGINALITY -->
+
+            <div class="drive-item originality">
+
+                <div class="drive-icon">💡</div>
+
+                <h3>Originality</h3>
+
+                <p>
+                    We believe every great game starts with an idea.
+                    We aim to develop original concepts and bring
+                    our own ideas to life, creating experiences
+                    that stand out through their individuality.
+                </p>
+
+            </div>
+
+            <!-- CREATIVITY -->
+
+            <div class="drive-item creativity">
+
+                <div class="drive-icon">🎨</div>
+
+                <h3>Creativity</h3>
+
+                <p>
+                    Creativity is at the heart of what we do.
+                    We enjoy exploring different concepts,
+                    experimenting with possibilities and finding
+                    interesting ways to turn ideas into engaging games.
+                </p>
+
+            </div>
+
+            <!-- QUALITY -->
+
+            <div class="drive-item quality">
+
+                <div class="drive-icon">⭐</div>
+
+                <h3>Quality</h3>
+
+                <p>
+                    We want every game we create to feel carefully
+                    developed. We aim to make our work enjoyable,
+                    polished and memorable.
+                </p>
 
             </div>
 
