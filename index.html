@@ -4,7 +4,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>CreativeJUMP Studio</title>
 
 <style>
@@ -13,6 +12,7 @@
     --navy: #17233d;
     --purple: #9178f5;
     --orange: #ffad70;
+    --muted: #68748a;
 }
 
 * {
@@ -21,14 +21,18 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: #ffffff;
+    background: #fff;
     color: var(--navy);
     overflow-x: hidden;
 }
 
-/* MAIN HEADER */
+/* HEADER */
 
 header {
     width: 100%;
@@ -45,7 +49,7 @@ header {
     display: block;
 }
 
-/* INTRODUCTION */
+/* HERO */
 
 .hero {
     text-align: center;
@@ -74,7 +78,7 @@ h1 span {
 .description {
     max-width: 550px;
     margin: 23px auto 0;
-    color: #68748a;
+    color: var(--muted);
     font-size: 17px;
     line-height: 1.8;
 }
@@ -88,8 +92,6 @@ h1 span {
     margin-top: 55px;
     overflow: hidden;
 }
-
-/* BACKGROUND DECORATIONS */
 
 .sun {
     position: absolute;
@@ -130,6 +132,7 @@ h1 span {
     bottom: 15px;
     background: #26344f;
     transform: skewY(-2deg);
+    overflow: hidden;
 }
 
 .road-lines {
@@ -140,10 +143,10 @@ h1 span {
     background: repeating-linear-gradient(
         90deg,
         transparent 0 35px,
-        #ffffff 35px 90px,
+        #fff 35px 90px,
         transparent 90px 125px
     );
-    animation: roadMove 0.65s linear infinite;
+    animation: roadMove .65s linear infinite;
 }
 
 @keyframes roadMove {
@@ -151,7 +154,7 @@ h1 span {
     to { transform: translateX(-125px); }
 }
 
-/* RACING CAR */
+/* CAR */
 
 .car-track {
     position: absolute;
@@ -170,15 +173,9 @@ h1 span {
 }
 
 @keyframes race {
-    from {
-        left: -340px;
-    }
-    to {
-        left: calc(100% + 340px);
-    }
+    from { left: -340px; }
+    to { left: calc(100% + 340px); }
 }
-
-/* CAR BODY */
 
 .car-body {
     position: absolute;
@@ -253,7 +250,7 @@ h1 span {
     border: 9px solid #66738a;
     border-radius: 50%;
     z-index: 3;
-    animation: wheelSpin 0.45s linear infinite;
+    animation: wheelSpin .45s linear infinite;
 }
 
 .wheel::after {
@@ -267,18 +264,11 @@ h1 span {
     left: 5px;
 }
 
-.wheel-one {
-    left: 55px;
-}
-
-.wheel-two {
-    right: 45px;
-}
+.wheel-one { left: 55px; }
+.wheel-two { right: 45px; }
 
 @keyframes wheelSpin {
-    to {
-        transform: rotate(360deg);
-    }
+    to { transform: rotate(360deg); }
 }
 
 /* SPEED LINES */
@@ -288,7 +278,7 @@ h1 span {
     height: 5px;
     border-radius: 10px;
     background: #9c8bff;
-    animation: speedMove 0.5s linear infinite;
+    animation: speedMove .5s linear infinite;
 }
 
 .speed-one {
@@ -305,28 +295,135 @@ h1 span {
 }
 
 @keyframes speedMove {
-    from {
-        transform: translateX(0);
-        opacity: 1;
-    }
-    to {
-        transform: translateX(-60px);
-        opacity: 0;
-    }
+    from { transform: translateX(0); opacity: 1; }
+    to { transform: translateX(-60px); opacity: 0; }
+}
+
+/* ABOUT US */
+
+.about {
+    padding: 105px 9%;
+    background: #f7f9ff;
+}
+
+.about-container {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.about-label {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.about-text h2 {
+    font-size: clamp(36px, 4vw, 52px);
+    line-height: 1.12;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.about-text h2 span {
+    color: var(--blue);
+}
+
+.about-text p {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 500px;
+}
+
+/* ABOUT ILLUSTRATION */
+
+.about-art {
+    min-height: 340px;
+    border-radius: 28px;
+    background: #e9efff;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.art-circle {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background: #d5e2ff;
+    position: absolute;
+}
+
+.art-circle::after {
+    content: "";
+    position: absolute;
+    inset: 25px;
+    border: 2px dashed #91aef8;
+    border-radius: 50%;
+}
+
+.art-square {
+    width: 115px;
+    height: 115px;
+    background: var(--blue);
+    border-radius: 28px;
+    transform: rotate(-12deg);
+    position: relative;
+    z-index: 1;
+    box-shadow: 12px 18px 0 #b4a4fa;
+}
+
+.art-square::before {
+    content: "C";
+    color: white;
+    font-size: 75px;
+    font-weight: 800;
+    position: absolute;
+    left: 29px;
+    top: 10px;
+}
+
+.art-dot {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    background: var(--orange);
+    border-radius: 50%;
+    top: 40px;
+    right: 65px;
+}
+
+.art-small {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    background: #70d9b7;
+    border-radius: 50%;
+    bottom: 45px;
+    left: 65px;
 }
 
 /* FOOTER */
 
 footer {
     text-align: center;
-    padding: 28px 15px;
+    padding: 30px 15px;
     color: #8993a5;
     font-size: 12px;
+    background: #fff;
 }
 
 /* MOBILE */
 
-@media (max-width: 600px) {
+@media (max-width: 700px) {
     header {
         padding-top: 28px;
     }
@@ -364,6 +461,19 @@ footer {
         transform: scale(.82);
         transform-origin: bottom left;
     }
+
+    .about {
+        padding: 75px 7%;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-art {
+        min-height: 280px;
+    }
 }
 
 /* ACCESSIBILITY */
@@ -393,6 +503,8 @@ footer {
 
 <main>
 
+<!-- HOMEPAGE -->
+
 <section class="hero">
 
     <p class="eyebrow">INDEPENDENT GAME STUDIO</p>
@@ -421,7 +533,6 @@ footer {
     <div class="car-track">
 
         <div class="car">
-
             <div class="car-body"></div>
             <div class="car-nose"></div>
             <div class="car-top"></div>
@@ -434,13 +545,55 @@ footer {
 
             <div class="speed-line speed-one"></div>
             <div class="speed-line speed-two"></div>
-
         </div>
 
     </div>
 
     <div class="road">
         <div class="road-lines"></div>
+    </div>
+
+</section>
+
+<!-- ABOUT US -->
+
+<section class="about">
+
+    <div class="about-container">
+
+        <div class="about-text">
+
+            <div class="about-label">GET TO KNOW US</div>
+
+            <h2>
+                About <span>Us.</span>
+            </h2>
+
+            <p>
+                CreativeJUMP Studio is an independent
+                British-Belgian game development studio.
+
+                We are passionate about creating original
+                games, exploring creative ideas and bringing
+                imaginative experiences to life. Our aim is
+                to build games that people can enjoy while
+                continually developing our skills and creativity.
+
+                We believe in originality, innovation and
+                the possibilities of game development.
+            </p>
+
+        </div>
+
+        <div class="about-art">
+
+            <div class="art-circle"></div>
+            <div class="art-dot"></div>
+            <div class="art-small"></div>
+            <div class="art-square"></div>
+
+        </div>
+
     </div>
 
 </section>
