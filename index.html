@@ -40,8 +40,10 @@ header {
     width: 100%;
     padding: 35px 20px 10px;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
+    gap: 22px;
 }
 
 .logo img {
@@ -49,6 +51,28 @@ header {
     max-width: 85vw;
     height: auto;
     display: block;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 700;
+    transition: color .2s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--blue);
 }
 
 /* HERO */
@@ -753,6 +777,10 @@ footer {
         width: 260px;
     }
 
+    nav {
+        gap: 28px;
+    }
+
     .hero {
         padding-top: 45px;
     }
@@ -885,6 +913,11 @@ footer {
     <a class="logo" href="#">
         <img src="logo.png" alt="CreativeJUMP Studio">
     </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="games.html">Games</a>
+    </nav>
 </header>
 
 <main>
