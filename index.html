@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,15 +9,12 @@
 <link rel="icon" type="image/png" href="logo.png">
 
 <style>
-
-<style>
 :root {
     --blue: #2864ed;
     --navy: #17233d;
     --purple: #9178f5;
     --orange: #ffad70;
     --muted: #68748a;
-    --light: #f7f9ff;
 }
 
 * {
@@ -34,10 +32,6 @@ body {
     background: #fff;
     color: var(--navy);
     overflow-x: hidden;
-}
-
-section {
-    width: 100%;
 }
 
 /* HEADER */
@@ -311,7 +305,7 @@ h1 span {
 
 .about {
     padding: 105px 9%;
-    background: var(--light);
+    background: #f7f9ff;
 }
 
 .about-container {
@@ -423,7 +417,7 @@ h1 span {
 
 .what-we-do {
     padding: 100px 9%;
-    background: #fff;
+    background: #ffffff;
     text-align: center;
 }
 
@@ -511,7 +505,7 @@ h1 span {
 }
 
 .card-back {
-    background: var(--navy);
+    background: #17233d;
     transform: rotateY(180deg);
 }
 
@@ -542,7 +536,7 @@ h1 span {
 
 .what-drives-us {
     padding: 100px 9%;
-    background: var(--light);
+    background: #f7f9ff;
     text-align: center;
 }
 
@@ -575,14 +569,13 @@ h1 span {
 
 .drives-columns {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 55px;
     margin-top: 55px;
     text-align: left;
 }
 
 .drive-item {
-    min-width: 0;
     padding-top: 22px;
     border-top: 4px solid;
 }
@@ -613,14 +606,13 @@ h1 span {
     color: var(--muted);
     font-size: 15px;
     line-height: 1.9;
-    overflow-wrap: break-word;
 }
 
 /* OUR HISTORY */
 
 .history {
     padding: 100px 9%;
-    background: #fff;
+    background: #ffffff;
     text-align: center;
 }
 
@@ -665,9 +657,9 @@ h1 span {
 .timeline::before {
     content: "";
     position: absolute;
-    top: 12px;
-    left: 12px;
-    right: 12px;
+    top: 13px;
+    left: 25%;
+    right: 25%;
     height: 3px;
     background: #e3e9f6;
 }
@@ -675,7 +667,6 @@ h1 span {
 .timeline-item {
     position: relative;
     padding-top: 45px;
-    min-width: 0;
 }
 
 .timeline-dot {
@@ -687,7 +678,7 @@ h1 span {
     border-radius: 50%;
     background: var(--blue);
     border: 6px solid #e3ebff;
-    z-index: 2;
+    z-index: 1;
 }
 
 .timeline-item:nth-child(2) .timeline-dot {
@@ -718,6 +709,27 @@ h1 span {
     font-size: 15px;
     line-height: 1.9;
     max-width: 410px;
+}
+
+/* CLICKABLE FLUXER LOGO */
+
+.fluxer-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+    background: #fff;
+}
+
+.fluxer-link img {
+    width: 48px;
+    height: 48px;
+    display: block;
+    transition: transform .2s ease;
+}
+
+.fluxer-link:hover img {
+    transform: scale(1.12);
 }
 
 /* FOOTER */
@@ -797,6 +809,8 @@ footer {
         height: 230px;
     }
 
+    /* WHAT DRIVES US MOBILE */
+
     .what-drives-us {
         padding: 75px 7%;
     }
@@ -811,6 +825,8 @@ footer {
         text-align: center;
     }
 
+    /* HISTORY MOBILE */
+
     .history {
         padding: 75px 7%;
     }
@@ -823,17 +839,12 @@ footer {
     }
 
     .timeline::before {
-        display: none;
-    }
-
-    .timeline::after {
-        content: "";
-        position: absolute;
-        top: 12px;
-        bottom: 12px;
+        top: 13px;
+        bottom: 15px;
         left: 24px;
+        right: auto;
         width: 3px;
-        background: #e3e9f6;
+        height: auto;
     }
 
     .timeline-item {
@@ -864,10 +875,6 @@ footer {
     .car {
         left: calc(50% - 150px);
     }
-
-    html {
-        scroll-behavior: auto;
-    }
 }
 </style>
 </head>
@@ -875,7 +882,7 @@ footer {
 <body>
 
 <header>
-    <a class="logo" href="#" aria-label="CreativeJUMP Studio homepage">
+    <a class="logo" href="#">
         <img src="logo.png" alt="CreativeJUMP Studio">
     </a>
 </header>
@@ -885,6 +892,7 @@ footer {
 <!-- HOMEPAGE -->
 
 <section class="hero">
+
     <p class="eyebrow">INDEPENDENT GAME STUDIO</p>
 
     <h1>
@@ -897,11 +905,12 @@ footer {
         British-Belgian game development studio
         driven by creativity and original ideas.
     </p>
+
 </section>
 
 <!-- RACING SCENE -->
 
-<section class="racing-scene" aria-label="Animated racing car illustration">
+<section class="racing-scene">
 
     <div class="sun"></div>
     <div class="decor-circle"></div>
@@ -931,9 +940,11 @@ footer {
 <!-- ABOUT US -->
 
 <section class="about">
+
     <div class="about-container">
 
         <div class="about-text">
+
             <div class="about-label">GET TO KNOW US</div>
 
             <h2>About <span>Us.</span></h2>
@@ -951,6 +962,7 @@ footer {
                 We believe in originality, innovation and
                 the possibilities of game development.
             </p>
+
         </div>
 
         <div class="about-art">
@@ -961,11 +973,13 @@ footer {
         </div>
 
     </div>
+
 </section>
 
 <!-- WHAT WE DO -->
 
 <section class="what-we-do">
+
     <div class="what-container">
 
         <div class="what-label">OUR WORK</div>
@@ -979,70 +993,118 @@ footer {
 
         <div class="cards">
 
+            <!-- GAME DEVELOPMENT -->
+
             <div class="flip-card" tabindex="0" role="button"
                  aria-label="Game Development. Hover or focus to reveal description.">
+
                 <div class="flip-inner">
 
                     <div class="card-face card-front">
+
                         <div class="card-icon">🎮</div>
+
                         <h3>Game Development</h3>
+
                         <div class="card-hint">DISCOVER MORE ↗</div>
+
                     </div>
 
                     <div class="card-face card-back">
+
                         <div class="card-icon">🎮</div>
+
                         <h3>Game Development</h3>
-                        <p>Creating and developing original games.</p>
+
+                        <p>
+                            Creating and developing
+                            original games.
+                        </p>
+
                     </div>
 
                 </div>
+
             </div>
+
+            <!-- CREATIVE IDEAS -->
 
             <div class="flip-card" tabindex="0" role="button"
                  aria-label="Creative Ideas. Hover or focus to reveal description.">
+
                 <div class="flip-inner">
 
                     <div class="card-face card-front purple">
+
                         <div class="card-icon">💡</div>
+
                         <h3>Creative Ideas</h3>
+
                         <div class="card-hint">DISCOVER MORE ↗</div>
+
                     </div>
 
                     <div class="card-face card-back">
+
                         <div class="card-icon">💡</div>
+
                         <h3>Creative Ideas</h3>
-                        <p>Exploring concepts and new possibilities.</p>
+
+                        <p>
+                            Exploring concepts and
+                            new possibilities.
+                        </p>
+
                     </div>
 
                 </div>
+
             </div>
+
+            <!-- BUILDING EXPERIENCES -->
 
             <div class="flip-card" tabindex="0" role="button"
                  aria-label="Building Experiences. Hover or focus to reveal description.">
+
                 <div class="flip-inner">
 
                     <div class="card-face card-front orange">
+
                         <div class="card-icon">✨</div>
+
                         <h3>Building Experiences</h3>
+
                         <div class="card-hint">DISCOVER MORE ↗</div>
+
                     </div>
 
                     <div class="card-face card-back">
+
                         <div class="card-icon">✨</div>
+
                         <h3>Building Experiences</h3>
-                        <p>Making games enjoyable and memorable.</p>
+
+                        <p>
+                            Making games enjoyable
+                            and memorable.
+                        </p>
+
                     </div>
 
                 </div>
+
             </div>
 
         </div>
+
     </div>
+
 </section>
 
 <!-- WHAT DRIVES US -->
 
 <section class="what-drives-us">
+
     <div class="drives-container">
 
         <div class="drives-label">OUR PRINCIPLES</div>
@@ -1055,46 +1117,66 @@ footer {
 
         <div class="drives-columns">
 
+            <!-- ORIGINALITY -->
+
             <div class="drive-item originality">
+
                 <div class="drive-icon">💡</div>
+
                 <h3>Originality</h3>
+
                 <p>
                     We believe every great game starts with an idea.
                     We aim to develop original concepts and bring
                     our own ideas to life, creating experiences
                     that stand out through their individuality.
                 </p>
+
             </div>
 
+            <!-- CREATIVITY -->
+
             <div class="drive-item creativity">
+
                 <div class="drive-icon">🎨</div>
+
                 <h3>Creativity</h3>
+
                 <p>
-                 
-        <p>
-            Creativity is at the heart of what we do.
-            We enjoy exploring different concepts,
-            experimenting with possibilities and finding
-            interesting ways to turn ideas into engaging games.
-        </p>
+                    Creativity is at the heart of what we do.
+                    We enjoy exploring different concepts,
+                    experimenting with possibilities and finding
+                    interesting ways to turn ideas into engaging games.
+                </p>
+
+            </div>
+
+            <!-- QUALITY -->
+
+            <div class="drive-item quality">
+
+                <div class="drive-icon">⭐</div>
+
+                <h3>Quality</h3>
+
+                <p>
+                    We want every game we create to feel carefully
+                    developed. We aim to make our work enjoyable,
+                    polished and memorable.
+                </p>
+
+            </div>
+
+        </div>
+
     </div>
 
-    <div class="drive-item quality">
-        <div class="drive-icon">⭐</div>
-        <h3>Quality</h3>
-        <p>
-            We want every game we create to feel carefully
-            developed. We aim to make our work enjoyable,
-            polished and memorable.
-        </p>
-    </div>
-</div>
-</div>
 </section>
 
 <!-- OUR HISTORY -->
 
 <section class="history">
+
     <div class="history-container">
 
         <div class="history-label">HOW IT STARTED</div>
@@ -1102,13 +1184,16 @@ footer {
         <h2>Our History</h2>
 
         <p class="history-intro">
-            Every studio has a beginning. Here's where the
-            CreativeJUMP Studio journey started.
+            Every studio has a beginning. Here's where
+            the CreativeJUMP Studio journey started.
         </p>
 
         <div class="timeline">
 
+            <!-- THE BEGINNING -->
+
             <div class="timeline-item">
+
                 <div class="timeline-dot"></div>
 
                 <span class="timeline-date">
@@ -1122,9 +1207,13 @@ footer {
                     marking the start of a journey towards
                     creating an independent game development studio.
                 </p>
+
             </div>
 
+            <!-- OFFICIAL FOUNDATION -->
+
             <div class="timeline-item">
+
                 <div class="timeline-dot"></div>
 
                 <span class="timeline-date">
@@ -1138,84 +1227,45 @@ footer {
                     turning the original idea into a studio
                     with ambitions to develop original games.
                 </p>
+
             </div>
 
         </div>
+
     </div>
+
 </section>
+
+<!-- CLICKABLE FLUXER LOGO -->
+
+<a class="fluxer-link"
+   href="https://fluxer.gg/LuEiOCBJ"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Join CreativeJUMP Studio on Fluxer">
+
+    <img
+        src="https://fluxer.com/press/download/fluxer-symbol-color.svg"
+        alt="Fluxer">
+
+</a>
 
 </main>
 
 <!-- FOOTER -->
 
 <footer>
-    © 2026 CreativeJUMP Studio. All rights reserved.
+    © <span id="year"></span>
+    CreativeJUMP Studio. All rights reserved.
 </footer>
 
-<style>
-/* MOBILE LAYOUT */
+<!-- AUTOMATIC COPYRIGHT YEAR -->
 
-@media (max-width: 700px) {
-
-    .header img {
-        max-width: 260px;
-    }
-
-    .hero h1 {
-        font-size: 2.5rem;
-    }
-
-    .hero p {
-        font-size: 1rem;
-    }
-
-    .about-container {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .about-illustration {
-        margin-top: 30px;
-    }
-
-    .what-we-do-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .drives-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .timeline {
-        flex-direction: column;
-        gap: 35px;
-    }
-
-    .timeline-item {
-        width: 100%;
-        text-align: left;
-    }
-
-    .timeline::before {
-        display: none;
-    }
-}
-
-/* ACCESSIBILITY */
-
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        scroll-behavior: auto !important;
-        transition-duration: 0.01ms !important;
-    }
-}
-</style>
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
 
 </body>
 </html>
-,
-                    
+
