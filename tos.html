@@ -51,6 +51,7 @@ nav {
     align-items: center;
     justify-content: center;
     gap: 35px;
+    flex-wrap: wrap;
 }
 
 nav a {
@@ -61,7 +62,8 @@ nav a {
     transition: color .2s ease;
 }
 
-nav a:hover {
+nav a:hover,
+nav a.active {
     color: var(--blue);
 }
 
@@ -69,16 +71,14 @@ nav a:hover {
 
 main {
     flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+    width: 100%;
 }
 
-/* TERMS SECTION */
+/* TERMS INTRODUCTION */
 
 .terms-section {
     width: 100%;
-    padding: 65px 20px 60px;
+    padding: 65px 20px 45px;
     text-align: center;
 }
 
@@ -103,6 +103,57 @@ h1 {
     line-height: 1.8;
     max-width: 550px;
     margin: 0 auto;
+}
+
+/* ACCEPTING THE TERMS */
+
+.accepting-section {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 25px 25px 55px;
+    text-align: center;
+}
+
+.accepting-section p {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+/* WEBSITE RULES */
+
+.rules-section {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 25px 25px 80px;
+}
+
+.rules-heading {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 40px;
+    color: var(--blue);
+    text-decoration: underline;
+    text-underline-offset: 8px;
+}
+
+.rule {
+    margin-bottom: 32px;
+}
+
+.rule h3 {
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    color: var(--navy);
+}
+
+.rule p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
 }
 
 /* CLICKABLE FLUXER LOGO */
@@ -144,11 +195,11 @@ footer {
     }
 
     nav {
-        gap: 28px;
+        gap: 22px;
     }
 
     .terms-section {
-        padding: 55px 20px 45px;
+        padding: 55px 20px 35px;
     }
 
     h1 {
@@ -157,6 +208,18 @@ footer {
 
     .message {
         font-size: 16px;
+    }
+
+    .accepting-section {
+        padding: 20px 25px 40px;
+    }
+
+    .rules-section {
+        padding: 20px 25px 60px;
+    }
+
+    .rules-heading {
+        font-size: 28px;
     }
 }
 
@@ -184,13 +247,14 @@ footer {
         <a href="index.html">Home</a>
         <a href="games.html">Games</a>
         <a href="careers.html">Careers</a>
+        <a href="tos.html" class="active" aria-current="page">Terms of Service</a>
     </nav>
 
 </header>
 
 <main>
 
-    <!-- TERMS OF SERVICE -->
+    <!-- TERMS OF SERVICE INTRODUCTION -->
 
     <section class="terms-section">
 
@@ -201,6 +265,97 @@ footer {
         <p class="message">
             Terms of Service in simple words! Make sure to follow them.
         </p>
+
+    </section>
+
+    <!-- ACCEPTING THE TERMS -->
+
+    <section class="accepting-section">
+
+        <p>
+            By using the CreativeJUMP Studio website, playing our games
+            or joining our official Fluxer community, you agree to follow
+            these Terms of Service.
+        </p>
+
+        <p>
+            If you don't agree with these rules, please don't use our
+            website, play our games or take part in our Fluxer community.
+        </p>
+
+        <p>
+            When using other platforms and services, you must also follow
+            their own rules, including Fluxer's Terms of Service and
+            Community Guidelines.
+        </p>
+
+    </section>
+
+    <!-- WEBSITE RULES -->
+
+    <section class="rules-section">
+
+        <h2 class="rules-heading">Website</h2>
+
+        <div class="rule">
+
+            <h3>1] Website Code</h3>
+
+            <p>
+                The CreativeJUMP Studio website is hosted on GitHub.
+                You are welcome to view its source code, but please do not
+                copy, redistribute, reuse or modify our code without
+                permission from CreativeJUMP Studio, as the website's
+                code is not released under the MIT licence.
+            </p>
+
+        </div>
+
+        <div class="rule">
+
+            <h3>2] Website Usage</h3>
+
+            <p>
+                Visitors should not attempt to damage, disrupt or interfere
+                with the CreativeJUMP Studio website or its normal operation.
+            </p>
+
+        </div>
+
+        <div class="rule">
+
+            <h3>3] Website Exploitation</h3>
+
+            <p>
+                Do not attempt to exploit the website to upload, publish
+                or display illegal content, or use vulnerabilities to make
+                unauthorised changes to the website.
+            </p>
+
+        </div>
+
+        <div class="rule">
+
+            <h3>4] External Links</h3>
+
+            <p>
+                Do not use links on the CreativeJUMP Studio website to
+                access or distribute harmful or illegal content.
+            </p>
+
+        </div>
+
+        <div class="rule">
+
+            <h3>5] Website Updates</h3>
+
+            <p>
+                The CreativeJUMP Studio website may be updated, changed
+                or temporarily unavailable from time to time. We may also
+                remove or change content whenever necessary.
+            </p>
+
+        </div>
 
     </section>
 
